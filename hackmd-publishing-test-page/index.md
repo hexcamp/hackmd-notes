@@ -13,6 +13,7 @@ Update the document below to force a build and deploy...
 * test67 - Dec 7
 * test68 - Dec 8
 * test69 - Dec 9
+* test70 - Dec 9
 
 ## Source document
 

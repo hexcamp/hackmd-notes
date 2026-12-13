@@ -10,14 +10,13 @@ Hello Bluesky!
 
 Update the document below to force a build and deploy...
 
-* test71 - Dec 10
-* test72 - Dec 11
-* test73 - Dec 11
 * test74 - Dec 12
+* test75 - Dec 13
 
 ## Source document
 
 * [HackMD](https://hackmd.io/jyIv93WeRjKAOJh4gGY1sg)
 * [GitHub](https://github.com/hexcamp/hackmd-notes/blob/main/hackmd-publishing-test-page/index.md)
+* [Debugging Publishing Pipeline](https://6kg6ryaaaaaa.vanhex.ca/operators_guide/kubernetes_tasks/debugging_publishing_pipeline.html)
 
 Publish-to: [6kgvhnw3nw3a.seahex.org](https://6kgvhnw3nw3a.seahex.org/)

@@ -10,10 +10,8 @@ Hello Bluesky!
 
 Update the document below to force a build and deploy...
 
-* test83 - Dec 21
-* test84 - Dec 23
-* test85 - Dec 23
 * test86 - Dec 25
+* test87 - Dec 25
 
 ## Source document
 
